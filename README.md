@@ -11,14 +11,14 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/T7SEN/fm-t7ui"><img src="./assets/card-t7ui.svg" width="410" alt="T7UI: Football Manager 27 shows condition and sharpness as icons. T7UI shows them as colored percentages."></a>
-<a href="https://github.com/T7SEN/coup-online"><img src="./assets/card-coup.svg" width="410" alt="Coup Online: The bluffing card game, online in real time. Rooms run on the server and dropped players can rejoin."></a>
-<a href="https://arche-lab.tech"><img src="./assets/card-archelab.svg" width="410" alt="ArcheLab: Free fan tools for The First Descendant. The first one builds chat messages in the game&#x27;s colors."></a>
-<a href="https://github.com/T7SEN/ResSwap"><img src="./assets/card-resswap.svg" width="410" alt="ResSwap: A Windows tray app that puts a monitor on a stretched resolution for games, then back again."></a>
-<a href="https://github.com/T7SEN/Leviathan-old"><img src="./assets/card-leviathan.svg" width="410" alt="Leviathan: A Discord leveling bot. Members earn XP in chat and voice, with ranks, seasons and anti-spam."></a>
-<img src="./assets/card-systemseven.svg" width="410" alt="SystemSeven: A Discord bot that posts when a Twitch stream goes live. Slash commands manage the alerts.">
-<a href="https://links.t7sen.com"><img src="./assets/card-t7sen-url.svg" width="410" alt="t7sen-url: My link page. It has a live Twitch card and /go/ short links that count their clicks."></a>
-<a href="https://github.com/T7SEN/portfolio"><img src="./assets/card-portfolio.svg" width="410" alt="t7sen.com v2: My next site. A particle field on the GPU that re-forms into each project. Out in 2027."></a>
+<a href="https://github.com/T7SEN/fm-t7ui"><img src="./assets/card-t7ui.svg" width="400" alt="T7UI: Football Manager 27 shows condition and sharpness as icons. T7UI shows them as colored percentages."></a>
+<a href="https://github.com/T7SEN/coup-online"><img src="./assets/card-coup.svg" width="400" alt="Coup Online: The bluffing card game, online in real time. Rooms run on the server and dropped players can rejoin."></a>
+<a href="https://arche-lab.tech"><img src="./assets/card-archelab.svg" width="400" alt="ArcheLab: Free fan tools for The First Descendant. The first one builds chat messages in the game&#x27;s colors."></a>
+<a href="https://github.com/T7SEN/ResSwap"><img src="./assets/card-resswap.svg" width="400" alt="ResSwap: A Windows tray app that puts a monitor on a stretched resolution for games, then back again."></a>
+<a href="https://github.com/T7SEN/Leviathan-old"><img src="./assets/card-leviathan.svg" width="400" alt="Leviathan: A Discord leveling bot. Members earn XP in chat and voice, with ranks, seasons and anti-spam."></a>
+<img src="./assets/card-systemseven.svg" width="400" alt="SystemSeven: A Discord bot that posts when a Twitch stream goes live. Slash commands manage the alerts.">
+<a href="https://links.t7sen.com"><img src="./assets/card-t7sen-url.svg" width="400" alt="t7sen-url: My link page. It has a live Twitch card and /go/ short links that count their clicks."></a>
+<a href="https://github.com/T7SEN/portfolio"><img src="./assets/card-portfolio.svg" width="400" alt="t7sen.com v2: My next site. A particle field on the GPU that re-forms into each project. Out in 2027."></a>
 </p>
 
 <p align="center">
