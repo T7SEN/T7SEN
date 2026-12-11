@@ -34,13 +34,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/T7SEN"><img src="./assets/activity.svg" width="100%" alt="Activity over the last 12 months: 437 contributions, and the latest public commits."></a>
+  <a href="https://github.com/T7SEN"><img src="./assets/activity.svg" width="100%" alt="Activity over the last 12 months, and the latest public commits."></a>
 </p>
 
 <p align="center">
   <a href="https://links.t7sen.com"><img src="./assets/contact.svg" width="100%" alt="Open to full-time roles and freelance work. Every way to reach me is on links.t7sen.com."></a>
-</p>
-
-<p align="center">
-  <a href="https://links.t7sen.com">links.t7sen.com</a>
 </p>
