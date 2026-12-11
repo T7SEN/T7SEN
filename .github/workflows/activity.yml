@@ -1,6 +1,10 @@
 name: Activity card
 
 on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - assets/activity.svg
   schedule:
     - cron: "17 3 * * *"  # once a day, 03:17 UTC
   workflow_dispatch:
