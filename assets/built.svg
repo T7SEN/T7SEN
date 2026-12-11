@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="48" viewBox="0 0 860 48" role="img" aria-label="Things i&#x27;ve built"><title>Things i&#x27;ve built</title><style>
+text{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif} .m{font-family:'Cascadia Mono',ui-monospace,SFMono-Regular,Consolas,Menlo,monospace}
+.a{animation-timing-function:cubic-bezier(.45,0,.55,1);animation-iteration-count:infinite}
+.in{animation:fadeUp .9s cubic-bezier(.2,.8,.2,1) both}
+@keyframes fadeUp{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><rect x=".5" y=".5" width="859" height="47" rx="14" fill="#111116" stroke="#1C1C24"/><defs><linearGradient id="hl" x1="0" x2="1"><stop offset="0" stop-color="#A855F7" stop-opacity="0"/><stop offset=".5" stop-color="#A855F7" stop-opacity=".55"/><stop offset="1" stop-color="#A855F7" stop-opacity="0"/></linearGradient></defs><rect x="40" y=".5" width="780" height="1" fill="url(#hl)"/><text x="32" y="29" class="m" font-size="12" letter-spacing="3" fill="#A78BFA">THINGS I&#x27;VE BUILT</text><text x="828" y="29" text-anchor="end" class="m" font-size="11" letter-spacing="1.5" fill="#9A9AAB">8 PROJECTS</text></svg>
