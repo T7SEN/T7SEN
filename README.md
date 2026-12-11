@@ -38,7 +38,7 @@
 </p>
 
 <p align="center">
-  <a href="https://links.t7sen.com"><img src="./assets/contact.svg" width="100%" alt="Have something to build? Let's talk."></a>
+  <a href="https://links.t7sen.com"><img src="./assets/contact.svg" width="100%" alt="Open to full-time roles and freelance work. Every way to reach me is on links.t7sen.com."></a>
 </p>
 
 <p align="center">
