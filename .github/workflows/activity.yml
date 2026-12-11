@@ -26,6 +26,10 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Give GitHub time to count the push
+        if: github.event_name == 'push'
+        run: sleep 90
+
       - name: Redraw assets/activity.svg
         run: python scripts/activity.py
         env:
